@@ -1,67 +1,79 @@
-# 🚀 Personal Command Center
+# Personal Command Center
 
-A modern personal productivity dashboard built using HTML, CSS, and JavaScript.  
-It helps users manage tasks, notes, and daily workflow in one place.
+A responsive, browser-based productivity dashboard built with **HTML, CSS, and vanilla JavaScript**. It brings everyday planning tools—tasks, notes, habits, focus sessions, and productivity insights—into one interface.
 
----
+**Live demo:** https://ancharishitha7.github.io/personal-command-center/
 
-## ✨ Features
-- Digital clock with 12h/24h toggle and optional seconds
-- Live date with multiple format options
-- Weather widget with humidity and wind speed
-- Daily Focus with streak tracking
-- Pomodoro timer with customizable durations
-- To-do list with priorities and filters
-- Quick notes with autosave and download
-- Daily habits tracker
-- Motivational quotes with copy function
-- Productivity statistics
-- Weekly activity chart
-- Productivity score calculation
-- Dark/Light theme with accent colors
-- Background animations toggle
-- Keyboard shortcuts
-- Data export/import/reset
-- Full responsive design
-- Glassmorphism UI
+## Features
 
----
+- **Dashboard:** digital clock, date, daily focus, and motivational quote.
+- **Task management:** create and organize to-do items with priorities and filters.
+- **Focus timer:** configurable Pomodoro work and break sessions.
+- **Quick notes:** write notes with autosave and download support.
+- **Habit tracking:** track daily habits and build consistency.
+- **Productivity insights:** statistics, weekly activity chart, and productivity score.
+- **Personalization:** dark/light theme, accent colors, and optional background animations.
+- **Convenience:** clock format options, weather information, keyboard shortcuts, and data export/import/reset controls.
+- **Responsive interface:** designed to work across desktop and mobile screen sizes.
 
-## 🛠️ Tech Stack
+## Tech stack
+
 - HTML5
 - CSS3
-- JavaScript (Vanilla JS)
+- Vanilla JavaScript
+
+No frontend framework or build step is required.
+
+## Run locally
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/ancharishitha7/personal-command-center.git
+   ```
+
+2. Open the project folder:
+
+   ```bash
+   cd personal-command-center
+   ```
+
+3. Open `index.html` in your browser.
+
+   For a local development server, you can use the VS Code **Live Server** extension.
+
+## Data and privacy
+
+The dashboard is a client-side application. Productivity data is stored in the browser, so it is associated with that browser and device rather than automatically synchronised to an online account. Clearing browser site data may remove locally stored information. Use the app's export option to keep a backup, and use import to restore a previously exported backup.
+
+Weather information may require an internet connection.
+
+## Screenshots
+
+### Home dashboard
+![Personal Command Center homepage](images/index.png)
+
+### Analytics
+![Personal Command Center analytics dashboard](images/analytics.png)
+
+## Project structure
+
+The application is organised into separate pages and page-specific styles/scripts, including the main dashboard, analytics, and settings views. Open `index.html` to start using the application.
+
+## Future improvements
+
+- Optional cloud backup and cross-device synchronisation.
+- Automated tests for data import/export and productivity calculations.
+- Improved accessibility checks and keyboard navigation.
+
+## Author
+
+**Rishitha**  
+Frontend Developer | Aspiring Full Stack Developer
+
+- GitHub: https://github.com/ancharishitha7
+- LinkedIn: https://www.linkedin.com/in/rishitha-ancha-083431315/
 
 ---
 
-## 🌐 Live Demo
-👉 https://ancharishitha7.github.io/personal-command-center/
-
-
----
-
-## 📂 GitHub Repository
-👉 https://github.com/ancharishitha7/personal-command-center
-
----
-## 📸 Screenshots
-![Homepage](images/index.png)
-![Dashboard](images/analytics.png)
-
-## 🚀 How to Run Locally
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/ancharishitha7/personal-command-center.git
-
-## 👩‍💻 Author
-
-Rishitha  
-Frontend Developer | Aspiring Full Stack Developer | Passionate about building interactive and user-friendly web applications  
-
-🔗 GitHub: https://github.com/ancharishitha7  
-🔗 LinkedIn: https://www.linkedin.com/in/rishitha-ancha-083431315  
-📩 Email: ancharishitha@gmail.com 
-
-> “Building clean, useful, and user-friendly web experiences.”
+If you find an issue or have a suggestion, feel free to open a GitHub issue.
